@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aashish Pradhan | Software Engineer</title>
+
+<meta name="description"
+content="Software Engineer at Visa building distributed systems, release orchestration platforms, reliability tooling, and developer infrastructure.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#0a0a0a;
+color:white;
+line-height:1.7;
+}
+
+.container{
+width:min(1200px,90%);
+margin:auto;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+backdrop-filter:blur(15px);
+background:rgba(10,10,10,.8);
+z-index:1000;
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.nav-content{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0;
+}
+
+.logo{
+font-size:1.2rem;
+font-weight:700;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+opacity:.8;
+transition:.3s;
+}
+
+.nav-links a:hover{
+opacity:1;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+padding-top:100px;
+}
+
+.hero-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.avatar{
+width:340px;
+height:340px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #1f1f1f;
+box-shadow:0 0 60px rgba(255,255,255,.08);
+}
+
+.badge{
+display:inline-block;
+padding:8px 16px;
+background:#171717;
+border:1px solid #262626;
+border-radius:50px;
+font-size:.85rem;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:4rem;
+line-height:1.1;
+margin-bottom:20px;
+font-weight:800;
+}
+
+.gradient{
+background:linear-gradient(90deg,#ffffff,#9ca3af);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+font-size:1.15rem;
+color:#b3b3b3;
+margin-bottom:30px;
+max-width:600px;
+}
+
+.buttons{
+display:flex;
+gap:16px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:14px 24px;
+border-radius:10px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.primary{
+background:white;
+color:black;
+}
+
+.secondary{
+border:1px solid #333;
+color:white;
+}
+
+.btn:hover{
+transform:translateY(-2px);
+}
+
+.section{
+padding:100px 0;
+}
+
+.section-title{
+font-size:2.5rem;
+margin-bottom:50px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.stat-card{
+background:#111;
+padding:30px;
+border-radius:18px;
+border:1px solid #222;
+}
+
+.stat-card h3{
+font-size:2rem;
+margin-bottom:10px;
+}
+
+.stat-card p{
+color:#9ca3af;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:25px;
+}
+
+.card{
+background:#111;
+padding:30px;
+border-radius:20px;
+border:1px solid #222;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+border-color:#444;
+}
+
+.card h3{
+margin-bottom:15px;
+font-size:1.4rem;
+}
+
+.card p{
+color:#b3b3b3;
+}
+
+.card ul{
+margin-top:15px;
+padding-left:20px;
+}
+
+.card li{
+margin-bottom:8px;
+color:#cfcfcf;
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+}
+
+.skill{
+padding:10px 16px;
+background:#161616;
+border:1px solid #2a2a2a;
+border-radius:50px;
+}
+
+.footer{
+padding:60px 0;
+text-align:center;
+border-top:1px solid #222;
+}
+
+.contact{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+margin-top:25px;
+}
+
+.contact a{
+color:white;
+text-decoration:none;
+}
+
+@media(max-width:900px){
+
+.hero-grid{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.avatar{
+width:250px;
+height:250px;
+margin:auto;
+}
+
+.hero h1{
+font-size:2.7rem;
+}
+
+.stats{
+grid-template-columns:1fr 1fr;
+}
+
+.buttons{
+justify-content:center;
+}
+
+.contact{
+justify-content:center;
+}
+}
+
+@media(max-width:600px){
+
+.stats{
+grid-template-columns:1fr;
+}
+
+.nav-links{
+display:none;
+}
+
+.hero h1{
+font-size:2.2rem;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="container nav-content">
+<div class="logo">Aashish Pradhan</div>
+
+<div class="nav-links">
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container hero-grid">
+
+<div>
+<img src="assets/avatar.jpg"
+alt="Aashish Pradhan"
+class="avatar">
+</div>
+
+<div>
+
+<div class="badge">
+Software Engineer @ Visa
+</div>
+
+<h1>
+Building
+<span class="gradient">
+Reliable Distributed Systems
+</span>
+at Scale
+</h1>
+
+<p>
+Software Engineer focused on distributed systems,
+platform engineering, release orchestration, cloud-native
+applications, and reliability tooling. Currently building
+internal platforms powering Visa payment infrastructure.
+</p>
+
+<div class="buttons">
+<a href="#projects" class="btn primary">
+View Projects
+</a>
+
+<a href="resume.pdf"
+class="btn secondary"
+target="_blank">
+Resume
+</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+
+<h2 class="section-title">
+Impact
+</h2>
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>100+</h3>
+<p>Microservices Coordinated</p>
+</div>
+
+<div class="stat-card">
+<h3>80%</h3>
+<p>Faster Deployments</p>
+</div>
+
+<div class="stat-card">
+<h3>90%</h3>
+<p>Test Coverage</p>
+</div>
+
+<div class="stat-card">
+<h3>40%</h3>
+<p>Faster Recovery Time</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="experience" class="section">
+
+<div class="container">
+
+<h2 class="section-title">
+Experience
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Software Engineer — Visa</h3>
+
+<p>
+June 2024 – Present | Bengaluru
+</p>
+
+<ul>
+<li>Built release orchestration platform supporting 100+ microservices.</li>
+<li>Reduced deployment time by 80% through workflow automation.</li>
+<li>Designed backend services in Go integrating Jira, ServiceNow and Cloudview.</li>
+<li>Implemented Temporal workflows for deployment validation.</li>
+<li>Created outage recovery tooling reducing recovery time by 40%.</li>
+<li>Developed real-time systems using REST APIs and WebSockets.</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Software Engineer Intern — Visa</h3>
+
+<p>
+May 2023 – July 2023
+</p>
+
+<ul>
+<li>Built cross-framework UI component library using StencilJS.</li>
+<li>Created 20+ reusable components.</li>
+<li>Enabled React and Angular interoperability.</li>
+<li>Improved frontend consistency across teams.</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="projects" class="section">
+
+<div class="container">
+
+<h2 class="section-title">
+Projects
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Project Tahiti</h3>
+
+<p>
+Modernized a production platform serving
+10,000+ monthly active users.
+</p>
+
+<ul>
+<li>30% faster navigation performance</li>
+<li>Autocomplete and pagination</li>
+<li>React, Next.js, GraphQL, Firebase</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Project Reclamation</h3>
+
+<p>
+Backend platform engineered for scalability,
+performance and reliability.
+</p>
+
+<ul>
+<li>99.9% uptime</li>
+<li>40% performance improvement</li>
+<li>Express, GraphQL, MongoDB</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="skills" class="section">
+
+<div class="container">
+
+<h2 class="section-title">
+Technical Skills
+</h2>
+
+<div class="skills">
+
+<span class="skill">Go</span>
+<span class="skill">Java</span>
+<span class="skill">C++</span>
+<span class="skill">TypeScript</span>
+<span class="skill">React</span>
+<span class="skill">Next.js</span>
+<span class="skill">Angular</span>
+<span class="skill">Spring Boot</span>
+<span class="skill">Temporal</span>
+<span class="skill">GraphQL</span>
+<span class="skill">Docker</span>
+<span class="skill">MongoDB</span>
+<span class="skill">PostgreSQL</span>
+<span class="skill">REST APIs</span>
+<span class="skill">Distributed Systems</span>
+<span class="skill">System Design</span>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="section-title">
+Engineering Philosophy
+</h2>
+
+<div class="card">
+
+<p>
+I enjoy solving problems at the intersection of
+distributed systems, reliability engineering and developer
+productivity. My goal is to build platforms that enable
+teams to move faster while maintaining operational excellence.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer id="contact" class="footer">
+
+<div class="container">
+
+<h2>Let's Connect</h2>
+
+<div class="contact">
+<a href="mailto:aashishpradhan.nitrkl@gmail.com">
+Email
+</a>
+
+<a href="https://linkedin.com" target="_blank">
+LinkedIn
+</a>
+
+<a href="https://github.com" target="_blank">
+GitHub
+</a>
+</div>
+
+<p style="margin-top:30px;color:#888;">
+© 2026 Aashish Pradhan
+</p>
+
+</div>
+
+</footer>
+
+</body>
+</html>
